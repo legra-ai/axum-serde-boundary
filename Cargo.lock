@@ -4,9 +4,9 @@ version = 4
 
 [[package]]
 name = "ahash"
-version = "0.8.14"
+version = "0.8.15"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "54dae3d1d7b8956f3506c4e999a74e77f932a59153ccf38ab8cf96db74bb9dc0"
+checksum = "3019c0b8d883a8a17df3129e417ef463c087807d245e8881a31d583dee1c0519"
 dependencies = [
  "cfg-if",
  "getrandom",
@@ -120,7 +120,7 @@ dependencies = [
  "bytes",
  "http-body-util",
  "http-content-negotiation",
- "rhusky 2.0.13",
+ "rhusky",
  "rmp-serde",
  "serde",
  "serde-stream-formats",
@@ -358,7 +358,7 @@ checksum = "54812f76858886c101c8f15d22c415d8ec8a799e164390f0bcec96fd127ed6a3"
 dependencies = [
  "axum",
  "http",
- "rhusky 2.0.13",
+ "rhusky",
  "thiserror 2.0.21",
  "tower",
  "unic-langid",
@@ -555,12 +555,6 @@ checksum = "f8dcc9c7d52a811697d2151c701e0d08956f92b0e24136cf4cf27b57a6a0d9bf"
 
 [[package]]
 name = "rhusky"
-version = "0.0.6"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "bd58f5095f1eaaee85441008005db48773976f5bb85bedd35d6cf3f04db8ec4b"
-
-[[package]]
-name = "rhusky"
 version = "2.0.13"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "fde3d1b47010e0fe5743f2f6b79094352327eef03c3ff32c550e6a41a58cff91"
@@ -633,13 +627,13 @@ dependencies = [
 
 [[package]]
 name = "serde-stream-formats"
-version = "0.1.7"
+version = "0.1.8"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2164b82b0d10fbc42e64cab31e2b084d20c68a8c2aa0b52384d2736a73c22e18"
+checksum = "5f55a001a81d479a32e3bc9d1df49f51a76d8afa7c0ffb412b41acc7cb432412"
 dependencies = [
  "bytes",
  "postcard",
- "rhusky 0.0.6",
+ "rhusky",
  "rmp-serde",
  "serde",
  "serde_json",
