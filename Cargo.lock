@@ -627,9 +627,9 @@ dependencies = [
 
 [[package]]
 name = "serde-stream-formats"
-version = "0.1.8"
+version = "0.1.9"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "5f55a001a81d479a32e3bc9d1df49f51a76d8afa7c0ffb412b41acc7cb432412"
+checksum = "08521faa6fb2b1a16d864c07fb8665940af7744ffca5b7f37610e0dadb491d78"
 dependencies = [
  "bytes",
  "postcard",
