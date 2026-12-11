@@ -115,7 +115,7 @@ dependencies = [
 
 [[package]]
 name = "axum-serde-boundary"
-version = "0.2.11"
+version = "0.2.12"
 dependencies = [
  "axum",
  "bytes",
