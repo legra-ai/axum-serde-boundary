@@ -4,9 +4,9 @@ version = 4
 
 [[package]]
 name = "ahash"
-version = "0.8.16"
+version = "0.8.17"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "df3ca8d1551af9c10613a1d38022524dc2ea76206f87b36e9d273bbe8e3e8d05"
+checksum = "ee2b2e91eb5db869ce567ad25f44ac14e1e3d1017d9866214b4314c108909860"
 dependencies = [
  "cfg-if",
  "getrandom",
@@ -375,9 +375,9 @@ dependencies = [
 
 [[package]]
 name = "http-content-negotiation"
-version = "0.4.17"
+version = "0.4.18"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "851c1370a235894104170eda5e2a7b45b909c823bd993a42dce44a3753d8c938"
+checksum = "c7461ce8ebfa757e57524b209a21404565be17e6313cb5c7f065f721b7ad6b9b"
 dependencies = [
  "axum",
  "http",
@@ -420,9 +420,9 @@ dependencies = [
 
 [[package]]
 name = "hyper-util"
-version = "0.1.21"
+version = "0.1.22"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ddc03d96684f9226b8a787cdb71488417b53ab5ea8fdb1dac946cb9431cc8bff"
+checksum = "94af64f0498600fb68aac31ebe9a148489f3f12b989fc22072be2b82368e268a"
 dependencies = [
  "bytes",
  "http",
@@ -669,9 +669,9 @@ dependencies = [
 
 [[package]]
 name = "serde-stream-formats"
-version = "0.1.14"
+version = "0.1.15"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d5be3250967d0bed0aa1dee64bc3d25b3e3ed25f882d2fa3b30c61d5c0077148"
+checksum = "c356e0849cabaf3e27ccef16b5d285872a8848f2d2478811f0894a1fab69c95c"
 dependencies = [
  "bytes",
  "postcard",
