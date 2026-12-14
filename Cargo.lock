@@ -29,9 +29,9 @@ checksum = "7d902e3d592a523def97af8f317b08ce16b7ab854c1985a0c671e6f15cebc236"
 
 [[package]]
 name = "async-fs-io"
-version = "0.2.19"
+version = "0.2.20"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ba786eee16a221b3070e4240ce27bb14d25bf42a183f894dd03cd45fb22a03d8"
+checksum = "35531ed670a1bdee0668fb216a872565840e76ddc834d6caf5ba425119ed4e37"
 dependencies = [
  "fs2",
  "tempfile",
@@ -375,9 +375,9 @@ dependencies = [
 
 [[package]]
 name = "http-content-negotiation"
-version = "0.4.18"
+version = "0.4.19"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c7461ce8ebfa757e57524b209a21404565be17e6313cb5c7f065f721b7ad6b9b"
+checksum = "51cfb78379523c76602bd7560f708d894a8041accc98461737eba447df4c1917"
 dependencies = [
  "axum",
  "http",
@@ -669,9 +669,9 @@ dependencies = [
 
 [[package]]
 name = "serde-stream-formats"
-version = "0.1.15"
+version = "0.1.16"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c356e0849cabaf3e27ccef16b5d285872a8848f2d2478811f0894a1fab69c95c"
+checksum = "943defc56d9de4d6e3f9b0d702ba457a8700c0e26ddb645c704aaf1d0cd698f0"
 dependencies = [
  "bytes",
  "postcard",
