@@ -148,7 +148,7 @@ jobs:
           target_commitish: ${{ needs.prepare.outputs.revision }}
           body_path: CHANGELOG_RELEASE.md
           draft: true
-      - uses: legra-ai/github-actions/.github/actions/publish-tested-crate@d5dfe6ec8e071057b413252d4696afb4c9c0dd15
+      - uses: legra-ai/github-actions/.github/actions/publish-tested-crate@770cf0e50d38c993cf825318271b73f1c2aed890
         with:
           crate: axum-serde-boundary
           version: ${{ needs.prepare.outputs.version }}
