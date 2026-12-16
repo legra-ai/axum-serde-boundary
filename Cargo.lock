@@ -375,9 +375,9 @@ dependencies = [
 
 [[package]]
 name = "http-content-negotiation"
-version = "0.4.20"
+version = "0.4.22"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2f5f3e2c1a0b4cb9177988bd1b840c08d527e60cc94a105f480d8626d2959763"
+checksum = "1cb3a6434f8ffe5dee43f6b02f30417b8d64a7847f7de3dcd38b91f143a29c53"
 dependencies = [
  "axum",
  "http",
@@ -584,9 +584,9 @@ checksum = "985ede7b27e96936c369ba18787c9178af0ef38d130792fc88e936242a7071c4"
 
 [[package]]
 name = "rhusky"
-version = "2.0.17"
+version = "2.0.19"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ee645a272d921aecc7795ac5522ceab65badc50b64da83f11f8cb3b2f5ab1fa8"
+checksum = "7ed4f57e759a66347f0eb00bfbe7c51004f1f131baff010e60f0af7f34e4b552"
 dependencies = [
  "async-fs-io",
  "tokio",
@@ -669,9 +669,9 @@ dependencies = [
 
 [[package]]
 name = "serde-stream-formats"
-version = "0.1.17"
+version = "0.1.19"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ac94c7f488e6195eb504b2ab37fd3af7881481661c55ca27174347d3112b844c"
+checksum = "c21c1a7d36ea76c4580bd8ca98375e152800d9bff345c29e5a25cc7203977377"
 dependencies = [
  "bytes",
  "postcard",
