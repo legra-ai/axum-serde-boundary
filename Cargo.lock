@@ -57,9 +57,9 @@ checksum = "1505bd5d3d116872e7271a6d4e16d81d0c8570876c8de68093a09ac269d8aac0"
 
 [[package]]
 name = "autocfg"
-version = "1.5.1"
+version = "1.5.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f2032f911046de80f0a198e0901378627c33f59ea0ac00e363d481118bd70a53"
+checksum = "107d767ae7f210ff0fc54d5c3a5b82d419af40bac5d038cc0a8a85c1c9720d0c"
 
 [[package]]
 name = "axum"
@@ -375,9 +375,9 @@ dependencies = [
 
 [[package]]
 name = "http-content-negotiation"
-version = "0.4.22"
+version = "0.4.23"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "1cb3a6434f8ffe5dee43f6b02f30417b8d64a7847f7de3dcd38b91f143a29c53"
+checksum = "66b9e6d8afa6c67cb9c92376b558d64ecaac8d1eec20df4b4a5ea03420bf49d6"
 dependencies = [
  "axum",
  "http",
@@ -669,9 +669,9 @@ dependencies = [
 
 [[package]]
 name = "serde-stream-formats"
-version = "0.1.19"
+version = "0.1.20"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c21c1a7d36ea76c4580bd8ca98375e152800d9bff345c29e5a25cc7203977377"
+checksum = "570a420b57833535d02a1fdf00c193acd3172374bf147bcde90c1866839053b3"
 dependencies = [
  "bytes",
  "postcard",
