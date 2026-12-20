@@ -375,9 +375,9 @@ dependencies = [
 
 [[package]]
 name = "http-content-negotiation"
-version = "0.4.25"
+version = "0.4.26"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4f7848bcdaaa9ba6d90c840eec20a9eccb769f76028456f0dcb344952a9dc397"
+checksum = "0a95103bd3928d7a9b1b0ee26f1b01884c36d0569215ecce7318a1542177fea3"
 dependencies = [
  "axum",
  "http",
@@ -669,9 +669,9 @@ dependencies = [
 
 [[package]]
 name = "serde-stream-formats"
-version = "0.1.22"
+version = "0.1.23"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "190ca836c6adb698da884816c3cf3352828d6faa3f5e77bad3918d0c5a8e9f9d"
+checksum = "9e81ef322e2cdcbbfb442be0179ce788f4caf2a18c791e23fa5217bffdb58608"
 dependencies = [
  "bytes",
  "postcard",
