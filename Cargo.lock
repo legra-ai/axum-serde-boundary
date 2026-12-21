@@ -115,7 +115,7 @@ dependencies = [
 
 [[package]]
 name = "axum-serde-boundary"
-version = "0.2.22"
+version = "0.2.23"
 dependencies = [
  "axum",
  "bytes",
@@ -669,9 +669,9 @@ dependencies = [
 
 [[package]]
 name = "serde-stream-formats"
-version = "0.1.23"
+version = "0.1.24"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "9e81ef322e2cdcbbfb442be0179ce788f4caf2a18c791e23fa5217bffdb58608"
+checksum = "bbd26e935ecc8479f0b31444ffe0965568193325d469ee8831afd5e2f7140ce9"
 dependencies = [
  "bytes",
  "postcard",
