@@ -375,9 +375,9 @@ dependencies = [
 
 [[package]]
 name = "http-content-negotiation"
-version = "0.4.26"
+version = "0.4.27"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "0a95103bd3928d7a9b1b0ee26f1b01884c36d0569215ecce7318a1542177fea3"
+checksum = "9ece5399f1b48d08b89c57fe2d661539834d4a7306868d94292002ed5581fcf1"
 dependencies = [
  "axum",
  "http",
@@ -669,9 +669,9 @@ dependencies = [
 
 [[package]]
 name = "serde-stream-formats"
-version = "0.1.24"
+version = "0.1.25"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "bbd26e935ecc8479f0b31444ffe0965568193325d469ee8831afd5e2f7140ce9"
+checksum = "fa55e784c647b81fb090239533fd109e50a91d27f30bfe72288d0be124b0fceb"
 dependencies = [
  "bytes",
  "postcard",
@@ -765,9 +765,9 @@ checksum = "0c790de23124f9ab44544d7ac05d60440adc586479ce501c1d6d7da3cd8c9cf5"
 
 [[package]]
 name = "smallvec"
-version = "1.16.6"
+version = "1.16.7"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3244542535d5de959d90ec55d1b5ff0fd2bb7b1310223907d5f11932847f7b59"
+checksum = "a45c9b37f353e2af7d6d19bee9af91fb0c46dec0cdf92fa014e882ee916cb56b"
 
 [[package]]
 name = "socket2"
