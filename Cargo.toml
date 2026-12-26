@@ -1,6 +1,6 @@
 [package]
 name = "axum-serde-boundary"
-version = "0.2.27"
+version = "0.2.28"
 description = "Typed Serde HTTP boundary for axum: streaming request-body extraction, Accept-negotiated streaming responses, and a machine-readable error envelope"
 authors = ["Jacobus Geluk <jacobus.geluk@dataroad.com>"]
 edition = "2024"
