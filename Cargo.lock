@@ -585,9 +585,9 @@ checksum = "985ede7b27e96936c369ba18787c9178af0ef38d130792fc88e936242a7071c4"
 
 [[package]]
 name = "rhusky"
-version = "2.0.24"
+version = "2.0.25"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "1214d1604515dc3f14efa2e2744bb99b45ba4dbd696bebfaf1039d8ea2589ae3"
+checksum = "c653c9fa581a49f4961b4ecd8762e436e4ccfdbf2494890a2ad9e4d7b3cdf39f"
 dependencies = [
  "async-fs-io",
  "tokio",
@@ -670,9 +670,9 @@ dependencies = [
 
 [[package]]
 name = "serde-stream-formats"
-version = "0.1.27"
+version = "0.1.28"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "6cb73791575950aee3ef124fb2a484504dade21214e40044e8b0a529b5542a55"
+checksum = "0eccf6c3e0a8885c774f009a9f9a3317e1e2f35d091fa08cd221cea6ef402c62"
 dependencies = [
  "bytes",
  "postcard",
