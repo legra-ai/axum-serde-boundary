@@ -29,9 +29,9 @@ checksum = "7d902e3d592a523def97af8f317b08ce16b7ab854c1985a0c671e6f15cebc236"
 
 [[package]]
 name = "async-fs-io"
-version = "0.2.22"
+version = "0.2.27"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "bc14dd749f27bc9895ebf0f7b98555051a5868b6c8d2bac101574c7e34cf7866"
+checksum = "04ae033ad15ee4b3d04ee9fa4fdd98dbfc70094c6db183407e3e61fe5bc18512"
 dependencies = [
  "fs2",
  "tempfile",
@@ -375,9 +375,9 @@ dependencies = [
 
 [[package]]
 name = "http-content-negotiation"
-version = "0.4.31"
+version = "0.4.32"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ebeb60c4b00d0fcd3f9ff4dd8d25af45423ec826e387b2fff30d9d84b77aa447"
+checksum = "60234144224153306a6b751e17c274569107a476d437b25c3a9767e5665bfdd9"
 dependencies = [
  "axum",
  "http",
@@ -561,9 +561,9 @@ checksum = "dc375e1527247fe1a97d8b7156678dfe7c1af2fc075c9a4db3690ecd2a148068"
 
 [[package]]
 name = "proc-macro2"
-version = "1.0.107"
+version = "1.0.113"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "985e7ec9bb745e6ce6535b544d84d6cd6f7ad8bd711c398938ae983b91a766d9"
+checksum = "00f528c9ee4b908f08eb962dc889d0131b4f10de6eecd9e83c18fbaee1bef229"
 dependencies = [
  "unicode-ident",
 ]
@@ -585,9 +585,9 @@ checksum = "985ede7b27e96936c369ba18787c9178af0ef38d130792fc88e936242a7071c4"
 
 [[package]]
 name = "rhusky"
-version = "2.0.25"
+version = "2.0.26"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c653c9fa581a49f4961b4ecd8762e436e4ccfdbf2494890a2ad9e4d7b3cdf39f"
+checksum = "2401a5ffa5e47e947e643e5842511835acb60d09c876201f5f27d5fc0f848cbc"
 dependencies = [
  "async-fs-io",
  "tokio",
@@ -670,9 +670,9 @@ dependencies = [
 
 [[package]]
 name = "serde-stream-formats"
-version = "0.1.28"
+version = "0.1.30"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "0eccf6c3e0a8885c774f009a9f9a3317e1e2f35d091fa08cd221cea6ef402c62"
+checksum = "789baffc7f13a6c742d354d5c44e4c44f2f5586e2a4d1fbe7aeb74f9f3c12712"
 dependencies = [
  "bytes",
  "postcard",
