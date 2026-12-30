@@ -375,9 +375,9 @@ dependencies = [
 
 [[package]]
 name = "http-content-negotiation"
-version = "0.4.32"
+version = "0.4.34"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "60234144224153306a6b751e17c274569107a476d437b25c3a9767e5665bfdd9"
+checksum = "84942fab261bdc2ca3b92b60c3ee8f9d60c1ae8d0ffdd46bf08332587d73f1eb"
 dependencies = [
  "axum",
  "http",
